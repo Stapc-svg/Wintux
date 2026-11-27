@@ -139,4 +139,4 @@ Open [`preview/index.html`](preview/index.html) in a browser. It's a clickable m
 
 ## License
 
-[MIT](LICENSE) © Stapc-svg. See [CHANGELOG.md](CHANGELOG.md) for the full history.
+[MIT](LICENSE) © Stapc_YT. See [CHANGELOG.md](CHANGELOG.md) for the full history.

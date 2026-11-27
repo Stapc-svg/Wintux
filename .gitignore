@@ -1,0 +1,8 @@
+# build output
+Wintux.exe
+*.o
+*.obj
+*.res
+src/res.o
+dist/
+*.zip
